@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExcelReplacer", "ExcelReplacer\ExcelReplacer.csproj", "{08519FB9-2CD4-4AB3-ACFC-EFE63A7A3DCA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{08519FB9-2CD4-4AB3-ACFC-EFE63A7A3DCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08519FB9-2CD4-4AB3-ACFC-EFE63A7A3DCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08519FB9-2CD4-4AB3-ACFC-EFE63A7A3DCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08519FB9-2CD4-4AB3-ACFC-EFE63A7A3DCA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

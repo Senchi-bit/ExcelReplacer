@@ -1,0 +1,29 @@
+﻿<Window x:Class="ExcelReplacer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Excel Replacer" Height="200" Width="400">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0 5 0 5">
+            <TextBlock Text="Что искать:" VerticalAlignment="Center" Width="100"/>
+            <TextBox x:Name="OldValueTextBox" Width="200"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="1" Margin="0 5 0 5">
+            <TextBlock Text="На что заменить:" VerticalAlignment="Center" Width="100"/>
+            <TextBox x:Name="NewValueTextBox" Width="200"/>
+        </StackPanel>
+
+        <Button Grid.Row="2" Content="Выбрать Excel и заменить" 
+                Width="200" HorizontalAlignment="Center" 
+                Click="ReplaceButton_Click" Margin="0 10 0 10"/>
+        
+        <TextBlock x:Name="StatusText" Grid.Row="3" Text="" Foreground="Green" TextAlignment="Center"/>
+    </Grid>
+</Window>
